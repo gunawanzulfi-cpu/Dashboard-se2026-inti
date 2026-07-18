@@ -1,0 +1,23 @@
+﻿{
+    "generated_at":  "2026-07-18T00:07:51+08:00",
+    "satker_code":  "5308",
+    "satker_name":  "Kabupaten Lembata",
+    "source_file":  "alokasi_web_se.xlsx",
+    "source_sheet":  "Daftar Rekap_SubSLS",
+    "jumlah_subsls":  1897,
+    "total_prelist":  49929,
+    "jumlah_override":  4,
+    "jumlah_fallback_master":  135,
+    "kode_invalid":  0,
+    "kode_duplikat":  0,
+    "master_wilayah_kosong":  0,
+    "ppl_kosong":  0,
+    "pml_kosong":  0,
+    "email_ppl_kosong":  0,
+    "email_pml_kosong":  0,
+    "kode_di_luar_satker":  0,
+    "status":  "SIAP",
+    "errors":  [
+
+               ]
+}

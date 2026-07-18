@@ -1,0 +1,10 @@
+{
+  "satker_code": "5308",
+  "satker_name": "Kabupaten Lembata",
+  "source_file": "data/source/alokasi_web_se.xlsx",
+  "source_sheet": "Daftar Rekap_SubSLS",
+  "master_file": "data/source/master_wilayah.csv",
+  "override_file": "data/source/override_petugas.csv",
+  "output_dir": "data/generated",
+  "core_release_zip_url": ""
+}
